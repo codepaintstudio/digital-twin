@@ -25,7 +25,7 @@ jobs:
           node-version: 18
 
       - name: Install pnpm
-        run: npm install -g pnpm
+        run: npm install -g pnpm@9.15.9
 
       - name: Set pnpm to use Taobao registry
         run: pnpm config set registry https://registry.npmmirror.com
